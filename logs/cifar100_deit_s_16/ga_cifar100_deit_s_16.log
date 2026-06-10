@@ -1,0 +1,85 @@
+/home/pnu_r/miniconda3/envs/wav2vec_finetune/lib/python3.11/site-packages/_distutils_hack/__init__.py:53: UserWarning: Reliance on distutils from stdlib is deprecated. Users must rely on setuptools to provide the distutils module. Avoid importing distutils or import setuptools first, and avoid setting SETUPTOOLS_USE_DISTUTILS=stdlib. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+/home/pnu_r/miniconda3/envs/wav2vec_finetune/lib/python3.11/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.3.0) or chardet (7.4.3)/charset_normalizer (3.3.2) doesn't match a supported version!
+  warnings.warn(
+/home/pnu_r/miniconda3/envs/wav2vec_finetune/lib/python3.11/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/home/pnu_r/miniconda3/envs/wav2vec_finetune/lib/python3.11/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/home/pnu_r/AMC/MoE/benchmark/architecture/deity.py:360: UserWarning: Overwriting deit_tiny_patch16_224 in registry with architecture.deity.deit_tiny_patch16_224. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  @register_model
+/home/pnu_r/AMC/MoE/benchmark/architecture/deity.py:365: UserWarning: Overwriting deit_small_patch16_224 in registry with architecture.deity.deit_small_patch16_224. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  @register_model
+/home/pnu_r/AMC/MoE/benchmark/architecture/deity.py:370: UserWarning: Overwriting deit_base_patch16_224 in registry with architecture.deity.deit_base_patch16_224. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  @register_model
+/home/pnu_r/AMC/MoE/benchmark/architecture/deity.py:375: UserWarning: Overwriting deit_base_patch16_384 in registry with architecture.deity.deit_base_patch16_384. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  @register_model
+/home/pnu_r/AMC/MoE/benchmark/architecture/deity.py:380: UserWarning: Overwriting deit_tiny_distilled_patch16_224 in registry with architecture.deity.deit_tiny_distilled_patch16_224. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  @register_model
+/home/pnu_r/AMC/MoE/benchmark/architecture/deity.py:385: UserWarning: Overwriting deit_small_distilled_patch16_224 in registry with architecture.deity.deit_small_distilled_patch16_224. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  @register_model
+/home/pnu_r/AMC/MoE/benchmark/architecture/deity.py:390: UserWarning: Overwriting deit_base_distilled_patch16_224 in registry with architecture.deity.deit_base_distilled_patch16_224. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  @register_model
+/home/pnu_r/AMC/MoE/benchmark/architecture/deity.py:395: UserWarning: Overwriting deit_base_distilled_patch16_384 in registry with architecture.deity.deit_base_distilled_patch16_384. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  @register_model
+wandb: Using wandb-core as the SDK backend.  Please refer to https://wandb.me/wandb-core for more information.
+wandb: Currently logged in as: daothanh (vinuni-continual-learning) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: Tracking run with wandb version 0.19.8
+wandb: Run data is saved locally in /home/pnu_r/AMC/MoE/benchmark/wandb/run-20260604_060054-f2ol30wy
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run unlearn_ga_ga_cifar100_deit_s_16
+wandb: ⭐️ View project at https://wandb.ai/daothanh/unlearning
+wandb: 🚀 View run at https://wandb.ai/daothanh/unlearning/runs/f2ol30wy
+/home/pnu_r/AMC/MoE/benchmark/unlearn.py:260: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(args.pretrained_model_path, map_location=device))
+
+========================================
+[*] initializing unlearning pipeline
+[*] config: config/random_unlearn/ga_cifar100_deit_s_16.yaml
+[*] device: cuda
+
+========================================
+[*] loading dataset: cifar100
+[*] unlearning setting: random
+[*] split sizes -> retain: 24000 | forget: 16000 | test: 5000 | unseen: 5000
+
+========================================
+[*] loading model: deit_small_patch16_224
+
+========================================
+[*] starting unlearning phase (ga)
+[*] evaluating epoch 1...
+wandb: uploading config.yaml
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                epoch ▁
+wandb:                   fa ▁
+wandb:                  mia ▁
+wandb:       peak_memory_gb ▁
+wandb:                   ra ▁
+wandb:                   ta ▁
+wandb: total_train_time_sec ▁
+wandb:         unlearn_loss ▁
+wandb: 
+wandb: Run summary:
+wandb:                epoch 1
+wandb:                   fa 0.00937
+wandb:                  mia 0.7785
+wandb:       peak_memory_gb 4.60412
+wandb:                   ra 0.01033
+wandb:                   ta 0.0114
+wandb: total_train_time_sec 24.36676
+wandb:         unlearn_loss 9.96621
+wandb: 
+wandb: 🚀 View run unlearn_ga_ga_cifar100_deit_s_16 at: https://wandb.ai/daothanh/unlearning/runs/f2ol30wy
+wandb: ⭐️ View project at: https://wandb.ai/daothanh/unlearning
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260604_060054-f2ol30wy/logs
+--> Epoch [1/200] | Time: 24.37s | Loss: 9.9662
+--> Metrics: RA: 1.03% | FA: 0.94% | TA: 1.14% | MIA: 0.7785
+----------------------------------------
+[*] early stopping triggered at epoch 1 (FA <= 0.8)
+
+[*] unlearning complete. Total time: 24.37s
+[*] final model saved to checkpoint/unlearn/ga_cifar100_deit_s_16/unlearned_ga_ga_cifar100_deit_s_16.pt

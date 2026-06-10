@@ -1,0 +1,766 @@
+/home/pnu_r/miniconda3/envs/wav2vec_finetune/lib/python3.11/site-packages/_distutils_hack/__init__.py:53: UserWarning: Reliance on distutils from stdlib is deprecated. Users must rely on setuptools to provide the distutils module. Avoid importing distutils or import setuptools first, and avoid setting SETUPTOOLS_USE_DISTUTILS=stdlib. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+/home/pnu_r/miniconda3/envs/wav2vec_finetune/lib/python3.11/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.3.0) or chardet (7.4.3)/charset_normalizer (3.3.2) doesn't match a supported version!
+  warnings.warn(
+wandb is installed but `wandb.integration.weave` is missing. Automatic wandb<>weave run linking is disabled. To enable it, upgrade wandb:
+    pip install --upgrade 'weave[wandb]'
+/home/pnu_r/miniconda3/envs/wav2vec_finetune/lib/python3.11/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/home/pnu_r/miniconda3/envs/wav2vec_finetune/lib/python3.11/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/home/pnu_r/AMC/MoE/benchmark/architecture/deity.py:360: UserWarning: Overwriting deit_tiny_patch16_224 in registry with architecture.deity.deit_tiny_patch16_224. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  @register_model
+/home/pnu_r/AMC/MoE/benchmark/architecture/deity.py:365: UserWarning: Overwriting deit_small_patch16_224 in registry with architecture.deity.deit_small_patch16_224. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  @register_model
+/home/pnu_r/AMC/MoE/benchmark/architecture/deity.py:370: UserWarning: Overwriting deit_base_patch16_224 in registry with architecture.deity.deit_base_patch16_224. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  @register_model
+/home/pnu_r/AMC/MoE/benchmark/architecture/deity.py:375: UserWarning: Overwriting deit_base_patch16_384 in registry with architecture.deity.deit_base_patch16_384. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  @register_model
+/home/pnu_r/AMC/MoE/benchmark/architecture/deity.py:380: UserWarning: Overwriting deit_tiny_distilled_patch16_224 in registry with architecture.deity.deit_tiny_distilled_patch16_224. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  @register_model
+/home/pnu_r/AMC/MoE/benchmark/architecture/deity.py:385: UserWarning: Overwriting deit_small_distilled_patch16_224 in registry with architecture.deity.deit_small_distilled_patch16_224. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  @register_model
+/home/pnu_r/AMC/MoE/benchmark/architecture/deity.py:390: UserWarning: Overwriting deit_base_distilled_patch16_224 in registry with architecture.deity.deit_base_distilled_patch16_224. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  @register_model
+/home/pnu_r/AMC/MoE/benchmark/architecture/deity.py:395: UserWarning: Overwriting deit_base_distilled_patch16_384 in registry with architecture.deity.deit_base_distilled_patch16_384. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  @register_model
+[36m[1mweave[0m: Logged in as Weights & Biases user: daothanh.
+[36m[1mweave[0m: View Weave data at https://wandb.ai/daothanh/unlearning/weave
+/home/pnu_r/AMC/MoE/benchmark/unlearn.py:252: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(args.pretrained_model_path, map_location=device))
+
+========================================
+[*] initializing unlearning pipeline
+[*] config: config/random_unlearn/boundary_expanding_pacs_resnet18.yaml
+[*] device: cuda
+
+========================================
+[*] loading dataset: pacs
+[*] unlearning setting: random
+[*] split sizes -> retain: 7193 | forget: 799 | test: 999 | unseen: 1000
+
+========================================
+[*] loading model: resnet18
+
+========================================
+[*] starting unlearning phase (boundary_expanding)
+[*] evaluating epoch 1...
+--> Epoch [1/200] | Time: 3.29s | Loss: 9.5989
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 96.00% | MIA: 0.6006
+----------------------------------------
+[*] evaluating epoch 2...
+--> Epoch [2/200] | Time: 1.34s | Loss: 9.6701
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 95.90% | MIA: 0.5913
+----------------------------------------
+[*] evaluating epoch 3...
+--> Epoch [3/200] | Time: 1.36s | Loss: 9.4731
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 95.70% | MIA: 0.5988
+----------------------------------------
+[*] evaluating epoch 4...
+--> Epoch [4/200] | Time: 1.31s | Loss: 9.6048
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 95.90% | MIA: 0.6056
+----------------------------------------
+[*] evaluating epoch 5...
+--> Epoch [5/200] | Time: 1.36s | Loss: 9.5155
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 96.00% | MIA: 0.5988
+----------------------------------------
+[*] evaluating epoch 6...
+--> Epoch [6/200] | Time: 1.31s | Loss: 9.4684
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 95.70% | MIA: 0.5850
+----------------------------------------
+[*] evaluating epoch 7...
+--> Epoch [7/200] | Time: 1.33s | Loss: 9.5835
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 96.00% | MIA: 0.6044
+----------------------------------------
+[*] evaluating epoch 8...
+--> Epoch [8/200] | Time: 1.34s | Loss: 9.4058
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 95.90% | MIA: 0.5844
+----------------------------------------
+[*] evaluating epoch 9...
+--> Epoch [9/200] | Time: 1.32s | Loss: 9.3257
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 95.70% | MIA: 0.5906
+----------------------------------------
+[*] evaluating epoch 10...
+--> Epoch [10/200] | Time: 1.32s | Loss: 9.3042
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 95.70% | MIA: 0.6000
+----------------------------------------
+[*] evaluating epoch 11...
+--> Epoch [11/200] | Time: 1.30s | Loss: 9.3518
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 95.90% | MIA: 0.5963
+----------------------------------------
+[*] evaluating epoch 12...
+--> Epoch [12/200] | Time: 1.33s | Loss: 9.3417
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 96.00% | MIA: 0.5975
+----------------------------------------
+[*] evaluating epoch 13...
+--> Epoch [13/200] | Time: 1.31s | Loss: 9.1358
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 95.90% | MIA: 0.5925
+----------------------------------------
+[*] evaluating epoch 14...
+--> Epoch [14/200] | Time: 1.31s | Loss: 9.2453
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 95.90% | MIA: 0.5744
+----------------------------------------
+[*] evaluating epoch 15...
+--> Epoch [15/200] | Time: 1.33s | Loss: 9.0981
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 95.30% | MIA: 0.5844
+----------------------------------------
+[*] evaluating epoch 16...
+--> Epoch [16/200] | Time: 1.36s | Loss: 9.1062
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 95.70% | MIA: 0.5856
+----------------------------------------
+[*] evaluating epoch 17...
+--> Epoch [17/200] | Time: 1.37s | Loss: 9.1167
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 95.60% | MIA: 0.5750
+----------------------------------------
+[*] evaluating epoch 18...
+--> Epoch [18/200] | Time: 1.31s | Loss: 9.0861
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 95.60% | MIA: 0.5831
+----------------------------------------
+[*] evaluating epoch 19...
+--> Epoch [19/200] | Time: 1.32s | Loss: 9.0730
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 95.80% | MIA: 0.5900
+----------------------------------------
+[*] evaluating epoch 20...
+--> Epoch [20/200] | Time: 1.32s | Loss: 9.0043
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 96.10% | MIA: 0.5925
+----------------------------------------
+[*] evaluating epoch 21...
+--> Epoch [21/200] | Time: 1.33s | Loss: 8.9560
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 95.80% | MIA: 0.5900
+----------------------------------------
+[*] evaluating epoch 22...
+--> Epoch [22/200] | Time: 1.34s | Loss: 8.9801
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 95.60% | MIA: 0.5787
+----------------------------------------
+[*] evaluating epoch 23...
+--> Epoch [23/200] | Time: 1.31s | Loss: 8.8165
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 95.50% | MIA: 0.5775
+----------------------------------------
+[*] evaluating epoch 24...
+--> Epoch [24/200] | Time: 1.33s | Loss: 8.8158
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 95.70% | MIA: 0.5875
+----------------------------------------
+[*] evaluating epoch 25...
+--> Epoch [25/200] | Time: 1.36s | Loss: 8.7099
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 95.80% | MIA: 0.5850
+----------------------------------------
+[*] evaluating epoch 26...
+--> Epoch [26/200] | Time: 1.33s | Loss: 8.7212
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 95.50% | MIA: 0.5844
+----------------------------------------
+[*] evaluating epoch 27...
+--> Epoch [27/200] | Time: 1.33s | Loss: 8.7419
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 95.60% | MIA: 0.5856
+----------------------------------------
+[*] evaluating epoch 28...
+--> Epoch [28/200] | Time: 1.37s | Loss: 8.6801
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 95.90% | MIA: 0.5769
+----------------------------------------
+[*] evaluating epoch 29...
+--> Epoch [29/200] | Time: 1.31s | Loss: 8.5719
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 95.60% | MIA: 0.5819
+----------------------------------------
+[*] evaluating epoch 30...
+--> Epoch [30/200] | Time: 1.32s | Loss: 8.6081
+--> Metrics: RA: 99.99% | FA: 100.00% | TA: 95.80% | MIA: 0.5994
+----------------------------------------
+[*] evaluating epoch 31...
+--> Epoch [31/200] | Time: 1.31s | Loss: 8.4427
+--> Metrics: RA: 99.99% | FA: 100.00% | TA: 95.80% | MIA: 0.5938
+----------------------------------------
+[*] evaluating epoch 32...
+--> Epoch [32/200] | Time: 1.33s | Loss: 8.5322
+--> Metrics: RA: 99.99% | FA: 100.00% | TA: 95.30% | MIA: 0.5900
+----------------------------------------
+[*] evaluating epoch 33...
+--> Epoch [33/200] | Time: 1.33s | Loss: 8.4782
+--> Metrics: RA: 99.99% | FA: 100.00% | TA: 95.70% | MIA: 0.5819
+----------------------------------------
+[*] evaluating epoch 34...
+--> Epoch [34/200] | Time: 1.36s | Loss: 8.4085
+--> Metrics: RA: 99.99% | FA: 100.00% | TA: 95.70% | MIA: 0.6013
+----------------------------------------
+[*] evaluating epoch 35...
+--> Epoch [35/200] | Time: 1.32s | Loss: 8.4581
+--> Metrics: RA: 99.99% | FA: 100.00% | TA: 95.50% | MIA: 0.5894
+----------------------------------------
+[*] evaluating epoch 36...
+--> Epoch [36/200] | Time: 1.35s | Loss: 8.3775
+--> Metrics: RA: 99.99% | FA: 100.00% | TA: 95.80% | MIA: 0.5969
+----------------------------------------
+[*] evaluating epoch 37...
+--> Epoch [37/200] | Time: 1.32s | Loss: 8.1605
+--> Metrics: RA: 99.99% | FA: 100.00% | TA: 95.50% | MIA: 0.6069
+----------------------------------------
+[*] evaluating epoch 38...
+--> Epoch [38/200] | Time: 1.31s | Loss: 8.3151
+--> Metrics: RA: 99.99% | FA: 100.00% | TA: 95.70% | MIA: 0.6088
+----------------------------------------
+[*] evaluating epoch 39...
+--> Epoch [39/200] | Time: 1.33s | Loss: 8.1747
+--> Metrics: RA: 99.99% | FA: 100.00% | TA: 95.70% | MIA: 0.6088
+----------------------------------------
+[*] evaluating epoch 40...
+--> Epoch [40/200] | Time: 1.32s | Loss: 8.1482
+--> Metrics: RA: 99.99% | FA: 100.00% | TA: 95.60% | MIA: 0.5881
+----------------------------------------
+[*] evaluating epoch 41...
+--> Epoch [41/200] | Time: 1.31s | Loss: 8.0576
+--> Metrics: RA: 99.99% | FA: 100.00% | TA: 95.60% | MIA: 0.5744
+----------------------------------------
+[*] evaluating epoch 42...
+--> Epoch [42/200] | Time: 1.32s | Loss: 8.0409
+--> Metrics: RA: 99.99% | FA: 100.00% | TA: 95.50% | MIA: 0.5950
+----------------------------------------
+[*] evaluating epoch 43...
+--> Epoch [43/200] | Time: 1.31s | Loss: 8.0016
+--> Metrics: RA: 99.97% | FA: 100.00% | TA: 95.60% | MIA: 0.5819
+----------------------------------------
+[*] evaluating epoch 44...
+--> Epoch [44/200] | Time: 1.33s | Loss: 7.9982
+--> Metrics: RA: 99.99% | FA: 100.00% | TA: 95.30% | MIA: 0.5962
+----------------------------------------
+[*] evaluating epoch 45...
+--> Epoch [45/200] | Time: 1.32s | Loss: 7.9284
+--> Metrics: RA: 99.99% | FA: 100.00% | TA: 95.70% | MIA: 0.5956
+----------------------------------------
+[*] evaluating epoch 46...
+--> Epoch [46/200] | Time: 1.32s | Loss: 7.9935
+--> Metrics: RA: 99.99% | FA: 100.00% | TA: 95.40% | MIA: 0.5906
+----------------------------------------
+[*] evaluating epoch 47...
+--> Epoch [47/200] | Time: 1.35s | Loss: 7.7831
+--> Metrics: RA: 99.97% | FA: 100.00% | TA: 95.40% | MIA: 0.6000
+----------------------------------------
+[*] evaluating epoch 48...
+--> Epoch [48/200] | Time: 1.34s | Loss: 7.7936
+--> Metrics: RA: 99.99% | FA: 100.00% | TA: 95.30% | MIA: 0.5994
+----------------------------------------
+[*] evaluating epoch 49...
+--> Epoch [49/200] | Time: 1.33s | Loss: 7.7011
+--> Metrics: RA: 99.94% | FA: 100.00% | TA: 95.30% | MIA: 0.5887
+----------------------------------------
+[*] evaluating epoch 50...
+--> Epoch [50/200] | Time: 1.34s | Loss: 7.5895
+--> Metrics: RA: 99.94% | FA: 100.00% | TA: 95.20% | MIA: 0.5931
+----------------------------------------
+[*] evaluating epoch 51...
+--> Epoch [51/200] | Time: 1.32s | Loss: 7.6288
+--> Metrics: RA: 99.97% | FA: 100.00% | TA: 95.10% | MIA: 0.5962
+----------------------------------------
+[*] evaluating epoch 52...
+--> Epoch [52/200] | Time: 1.30s | Loss: 7.5775
+--> Metrics: RA: 99.93% | FA: 100.00% | TA: 95.30% | MIA: 0.6069
+----------------------------------------
+[*] evaluating epoch 53...
+--> Epoch [53/200] | Time: 1.33s | Loss: 7.3806
+--> Metrics: RA: 99.90% | FA: 100.00% | TA: 95.30% | MIA: 0.5887
+----------------------------------------
+[*] evaluating epoch 54...
+--> Epoch [54/200] | Time: 1.32s | Loss: 7.3670
+--> Metrics: RA: 99.94% | FA: 100.00% | TA: 95.10% | MIA: 0.5869
+----------------------------------------
+[*] evaluating epoch 55...
+--> Epoch [55/200] | Time: 1.31s | Loss: 7.3354
+--> Metrics: RA: 99.94% | FA: 100.00% | TA: 95.10% | MIA: 0.6000
+----------------------------------------
+[*] evaluating epoch 56...
+--> Epoch [56/200] | Time: 1.31s | Loss: 7.3425
+--> Metrics: RA: 99.93% | FA: 100.00% | TA: 95.20% | MIA: 0.5962
+----------------------------------------
+[*] evaluating epoch 57...
+--> Epoch [57/200] | Time: 1.31s | Loss: 7.2044
+--> Metrics: RA: 99.96% | FA: 100.00% | TA: 94.99% | MIA: 0.5900
+----------------------------------------
+[*] evaluating epoch 58...
+--> Epoch [58/200] | Time: 1.33s | Loss: 7.1187
+--> Metrics: RA: 99.92% | FA: 100.00% | TA: 95.30% | MIA: 0.6069
+----------------------------------------
+[*] evaluating epoch 59...
+--> Epoch [59/200] | Time: 1.31s | Loss: 7.2605
+--> Metrics: RA: 99.93% | FA: 100.00% | TA: 94.99% | MIA: 0.5931
+----------------------------------------
+[*] evaluating epoch 60...
+--> Epoch [60/200] | Time: 1.32s | Loss: 7.0363
+--> Metrics: RA: 99.92% | FA: 99.87% | TA: 95.10% | MIA: 0.6038
+----------------------------------------
+[*] evaluating epoch 61...
+--> Epoch [61/200] | Time: 1.33s | Loss: 7.0186
+--> Metrics: RA: 99.90% | FA: 99.87% | TA: 95.10% | MIA: 0.5937
+----------------------------------------
+[*] evaluating epoch 62...
+--> Epoch [62/200] | Time: 1.32s | Loss: 7.0626
+--> Metrics: RA: 99.90% | FA: 99.87% | TA: 94.99% | MIA: 0.6038
+----------------------------------------
+[*] evaluating epoch 63...
+--> Epoch [63/200] | Time: 1.34s | Loss: 6.9038
+--> Metrics: RA: 99.87% | FA: 100.00% | TA: 95.20% | MIA: 0.6050
+----------------------------------------
+[*] evaluating epoch 64...
+--> Epoch [64/200] | Time: 1.31s | Loss: 7.0328
+--> Metrics: RA: 99.90% | FA: 100.00% | TA: 95.30% | MIA: 0.6044
+----------------------------------------
+[*] evaluating epoch 65...
+--> Epoch [65/200] | Time: 1.33s | Loss: 6.9888
+--> Metrics: RA: 99.87% | FA: 99.87% | TA: 95.20% | MIA: 0.5925
+----------------------------------------
+[*] evaluating epoch 66...
+--> Epoch [66/200] | Time: 1.30s | Loss: 6.7763
+--> Metrics: RA: 99.85% | FA: 100.00% | TA: 94.89% | MIA: 0.6056
+----------------------------------------
+[*] evaluating epoch 67...
+--> Epoch [67/200] | Time: 1.33s | Loss: 6.6970
+--> Metrics: RA: 99.83% | FA: 99.87% | TA: 94.89% | MIA: 0.6031
+----------------------------------------
+[*] evaluating epoch 68...
+--> Epoch [68/200] | Time: 1.33s | Loss: 6.7303
+--> Metrics: RA: 99.83% | FA: 99.87% | TA: 94.49% | MIA: 0.6050
+----------------------------------------
+[*] evaluating epoch 69...
+--> Epoch [69/200] | Time: 1.35s | Loss: 6.7262
+--> Metrics: RA: 99.82% | FA: 99.87% | TA: 94.89% | MIA: 0.5938
+----------------------------------------
+[*] evaluating epoch 70...
+--> Epoch [70/200] | Time: 1.36s | Loss: 6.6150
+--> Metrics: RA: 99.82% | FA: 99.87% | TA: 94.59% | MIA: 0.5956
+----------------------------------------
+[*] evaluating epoch 71...
+--> Epoch [71/200] | Time: 1.31s | Loss: 6.5793
+--> Metrics: RA: 99.75% | FA: 99.75% | TA: 94.69% | MIA: 0.5994
+----------------------------------------
+[*] evaluating epoch 72...
+--> Epoch [72/200] | Time: 1.32s | Loss: 6.4487
+--> Metrics: RA: 99.79% | FA: 100.00% | TA: 94.39% | MIA: 0.5950
+----------------------------------------
+[*] evaluating epoch 73...
+--> Epoch [73/200] | Time: 1.30s | Loss: 6.3962
+--> Metrics: RA: 99.79% | FA: 99.87% | TA: 94.89% | MIA: 0.6063
+----------------------------------------
+[*] evaluating epoch 74...
+--> Epoch [74/200] | Time: 1.33s | Loss: 6.3372
+--> Metrics: RA: 99.76% | FA: 99.87% | TA: 94.99% | MIA: 0.6025
+----------------------------------------
+[*] evaluating epoch 75...
+--> Epoch [75/200] | Time: 1.32s | Loss: 6.3097
+--> Metrics: RA: 99.75% | FA: 99.87% | TA: 94.89% | MIA: 0.6038
+----------------------------------------
+[*] evaluating epoch 76...
+--> Epoch [76/200] | Time: 1.32s | Loss: 6.3038
+--> Metrics: RA: 99.71% | FA: 99.75% | TA: 94.69% | MIA: 0.6006
+----------------------------------------
+[*] evaluating epoch 77...
+--> Epoch [77/200] | Time: 1.31s | Loss: 6.1798
+--> Metrics: RA: 99.71% | FA: 99.75% | TA: 94.79% | MIA: 0.5962
+----------------------------------------
+[*] evaluating epoch 78...
+--> Epoch [78/200] | Time: 1.35s | Loss: 6.0734
+--> Metrics: RA: 99.62% | FA: 99.62% | TA: 94.69% | MIA: 0.6106
+----------------------------------------
+[*] evaluating epoch 79...
+--> Epoch [79/200] | Time: 1.33s | Loss: 6.0530
+--> Metrics: RA: 99.67% | FA: 99.75% | TA: 94.79% | MIA: 0.6144
+----------------------------------------
+[*] evaluating epoch 80...
+--> Epoch [80/200] | Time: 1.32s | Loss: 5.9142
+--> Metrics: RA: 99.58% | FA: 99.50% | TA: 94.59% | MIA: 0.6100
+----------------------------------------
+[*] evaluating epoch 81...
+--> Epoch [81/200] | Time: 1.34s | Loss: 5.8817
+--> Metrics: RA: 99.47% | FA: 99.50% | TA: 94.19% | MIA: 0.5988
+----------------------------------------
+[*] evaluating epoch 82...
+--> Epoch [82/200] | Time: 1.32s | Loss: 5.9394
+--> Metrics: RA: 99.44% | FA: 99.50% | TA: 94.69% | MIA: 0.6019
+----------------------------------------
+[*] evaluating epoch 83...
+--> Epoch [83/200] | Time: 1.32s | Loss: 5.7661
+--> Metrics: RA: 99.33% | FA: 99.37% | TA: 94.39% | MIA: 0.6062
+----------------------------------------
+[*] evaluating epoch 84...
+--> Epoch [84/200] | Time: 1.32s | Loss: 5.7320
+--> Metrics: RA: 99.46% | FA: 99.37% | TA: 94.59% | MIA: 0.6181
+----------------------------------------
+[*] evaluating epoch 85...
+--> Epoch [85/200] | Time: 1.30s | Loss: 5.8525
+--> Metrics: RA: 99.36% | FA: 99.37% | TA: 94.29% | MIA: 0.6213
+----------------------------------------
+[*] evaluating epoch 86...
+--> Epoch [86/200] | Time: 1.31s | Loss: 5.6678
+--> Metrics: RA: 99.28% | FA: 99.37% | TA: 93.89% | MIA: 0.6019
+----------------------------------------
+[*] evaluating epoch 87...
+--> Epoch [87/200] | Time: 1.31s | Loss: 5.6544
+--> Metrics: RA: 99.11% | FA: 99.25% | TA: 93.89% | MIA: 0.6056
+----------------------------------------
+[*] evaluating epoch 88...
+--> Epoch [88/200] | Time: 1.34s | Loss: 5.5408
+--> Metrics: RA: 99.07% | FA: 99.25% | TA: 93.89% | MIA: 0.6200
+----------------------------------------
+[*] evaluating epoch 89...
+--> Epoch [89/200] | Time: 1.33s | Loss: 5.4753
+--> Metrics: RA: 98.79% | FA: 99.00% | TA: 93.69% | MIA: 0.6131
+----------------------------------------
+[*] evaluating epoch 90...
+--> Epoch [90/200] | Time: 1.33s | Loss: 5.4923
+--> Metrics: RA: 98.90% | FA: 98.87% | TA: 93.59% | MIA: 0.6050
+----------------------------------------
+[*] evaluating epoch 91...
+--> Epoch [91/200] | Time: 1.32s | Loss: 5.3647
+--> Metrics: RA: 98.79% | FA: 98.87% | TA: 93.59% | MIA: 0.6125
+----------------------------------------
+[*] evaluating epoch 92...
+--> Epoch [92/200] | Time: 1.36s | Loss: 5.3937
+--> Metrics: RA: 98.55% | FA: 98.75% | TA: 92.99% | MIA: 0.6112
+----------------------------------------
+[*] evaluating epoch 93...
+--> Epoch [93/200] | Time: 1.32s | Loss: 5.2354
+--> Metrics: RA: 98.54% | FA: 98.75% | TA: 93.29% | MIA: 0.6163
+----------------------------------------
+[*] evaluating epoch 94...
+--> Epoch [94/200] | Time: 1.34s | Loss: 5.2305
+--> Metrics: RA: 97.89% | FA: 98.25% | TA: 92.69% | MIA: 0.6081
+----------------------------------------
+[*] evaluating epoch 95...
+--> Epoch [95/200] | Time: 1.31s | Loss: 5.2097
+--> Metrics: RA: 98.60% | FA: 98.75% | TA: 93.09% | MIA: 0.6106
+----------------------------------------
+[*] evaluating epoch 96...
+--> Epoch [96/200] | Time: 1.31s | Loss: 5.1346
+--> Metrics: RA: 98.08% | FA: 98.25% | TA: 92.59% | MIA: 0.6056
+----------------------------------------
+[*] evaluating epoch 97...
+--> Epoch [97/200] | Time: 1.32s | Loss: 4.9973
+--> Metrics: RA: 97.23% | FA: 97.87% | TA: 91.79% | MIA: 0.6175
+----------------------------------------
+[*] evaluating epoch 98...
+--> Epoch [98/200] | Time: 1.32s | Loss: 4.9538
+--> Metrics: RA: 97.44% | FA: 97.75% | TA: 91.69% | MIA: 0.6150
+----------------------------------------
+[*] evaluating epoch 99...
+--> Epoch [99/200] | Time: 1.33s | Loss: 4.9165
+--> Metrics: RA: 97.41% | FA: 98.00% | TA: 91.99% | MIA: 0.6188
+----------------------------------------
+[*] evaluating epoch 100...
+--> Epoch [100/200] | Time: 1.32s | Loss: 4.8347
+--> Metrics: RA: 97.18% | FA: 97.87% | TA: 91.49% | MIA: 0.6144
+----------------------------------------
+[*] evaluating epoch 101...
+--> Epoch [101/200] | Time: 1.32s | Loss: 4.7897
+--> Metrics: RA: 97.14% | FA: 98.12% | TA: 91.69% | MIA: 0.6137
+----------------------------------------
+[*] evaluating epoch 102...
+--> Epoch [102/200] | Time: 1.34s | Loss: 4.7505
+--> Metrics: RA: 96.57% | FA: 97.12% | TA: 90.69% | MIA: 0.6175
+----------------------------------------
+[*] evaluating epoch 103...
+--> Epoch [103/200] | Time: 1.33s | Loss: 4.7087
+--> Metrics: RA: 96.30% | FA: 96.62% | TA: 89.99% | MIA: 0.6106
+----------------------------------------
+[*] evaluating epoch 104...
+--> Epoch [104/200] | Time: 1.33s | Loss: 4.6160
+--> Metrics: RA: 95.84% | FA: 96.37% | TA: 89.79% | MIA: 0.6138
+----------------------------------------
+[*] evaluating epoch 105...
+--> Epoch [105/200] | Time: 1.31s | Loss: 4.6448
+--> Metrics: RA: 96.18% | FA: 96.62% | TA: 89.99% | MIA: 0.6200
+----------------------------------------
+[*] evaluating epoch 106...
+--> Epoch [106/200] | Time: 1.33s | Loss: 4.5940
+--> Metrics: RA: 96.19% | FA: 96.37% | TA: 89.79% | MIA: 0.6069
+----------------------------------------
+[*] evaluating epoch 107...
+--> Epoch [107/200] | Time: 1.33s | Loss: 4.5159
+--> Metrics: RA: 95.88% | FA: 95.99% | TA: 89.29% | MIA: 0.6075
+----------------------------------------
+[*] evaluating epoch 108...
+--> Epoch [108/200] | Time: 1.31s | Loss: 4.3470
+--> Metrics: RA: 95.62% | FA: 95.87% | TA: 89.09% | MIA: 0.6125
+----------------------------------------
+[*] evaluating epoch 109...
+--> Epoch [109/200] | Time: 1.33s | Loss: 4.4496
+--> Metrics: RA: 95.77% | FA: 95.99% | TA: 89.19% | MIA: 0.6013
+----------------------------------------
+[*] evaluating epoch 110...
+--> Epoch [110/200] | Time: 1.34s | Loss: 4.3771
+--> Metrics: RA: 95.63% | FA: 95.87% | TA: 88.89% | MIA: 0.6238
+----------------------------------------
+[*] evaluating epoch 111...
+--> Epoch [111/200] | Time: 1.31s | Loss: 4.3700
+--> Metrics: RA: 95.06% | FA: 95.74% | TA: 87.89% | MIA: 0.6219
+----------------------------------------
+[*] evaluating epoch 112...
+--> Epoch [112/200] | Time: 1.32s | Loss: 4.3108
+--> Metrics: RA: 94.86% | FA: 95.24% | TA: 87.79% | MIA: 0.6150
+----------------------------------------
+[*] evaluating epoch 113...
+--> Epoch [113/200] | Time: 1.32s | Loss: 4.2748
+--> Metrics: RA: 94.63% | FA: 94.99% | TA: 87.49% | MIA: 0.6131
+----------------------------------------
+[*] evaluating epoch 114...
+--> Epoch [114/200] | Time: 1.32s | Loss: 4.1167
+--> Metrics: RA: 94.29% | FA: 93.99% | TA: 87.39% | MIA: 0.5975
+----------------------------------------
+[*] evaluating epoch 115...
+--> Epoch [115/200] | Time: 1.31s | Loss: 4.1419
+--> Metrics: RA: 93.60% | FA: 93.74% | TA: 86.39% | MIA: 0.6250
+----------------------------------------
+[*] evaluating epoch 116...
+--> Epoch [116/200] | Time: 1.34s | Loss: 4.1255
+--> Metrics: RA: 93.02% | FA: 93.12% | TA: 86.09% | MIA: 0.6169
+----------------------------------------
+[*] evaluating epoch 117...
+--> Epoch [117/200] | Time: 1.32s | Loss: 4.1468
+--> Metrics: RA: 92.77% | FA: 92.99% | TA: 86.09% | MIA: 0.6144
+----------------------------------------
+[*] evaluating epoch 118...
+--> Epoch [118/200] | Time: 1.31s | Loss: 3.9676
+--> Metrics: RA: 92.69% | FA: 92.99% | TA: 85.59% | MIA: 0.6169
+----------------------------------------
+[*] evaluating epoch 119...
+--> Epoch [119/200] | Time: 1.31s | Loss: 3.9275
+--> Metrics: RA: 92.78% | FA: 92.62% | TA: 85.19% | MIA: 0.6225
+----------------------------------------
+[*] evaluating epoch 120...
+--> Epoch [120/200] | Time: 1.38s | Loss: 3.9814
+--> Metrics: RA: 93.41% | FA: 93.37% | TA: 86.09% | MIA: 0.6194
+----------------------------------------
+[*] evaluating epoch 121...
+--> Epoch [121/200] | Time: 1.31s | Loss: 3.8531
+--> Metrics: RA: 92.12% | FA: 92.49% | TA: 84.88% | MIA: 0.6219
+----------------------------------------
+[*] evaluating epoch 122...
+--> Epoch [122/200] | Time: 1.33s | Loss: 3.8053
+--> Metrics: RA: 91.80% | FA: 91.99% | TA: 84.88% | MIA: 0.6113
+----------------------------------------
+[*] evaluating epoch 123...
+--> Epoch [123/200] | Time: 1.30s | Loss: 3.8069
+--> Metrics: RA: 91.74% | FA: 91.86% | TA: 85.29% | MIA: 0.6062
+----------------------------------------
+[*] evaluating epoch 124...
+--> Epoch [124/200] | Time: 1.33s | Loss: 3.8089
+--> Metrics: RA: 92.24% | FA: 91.99% | TA: 85.29% | MIA: 0.6275
+----------------------------------------
+[*] evaluating epoch 125...
+--> Epoch [125/200] | Time: 1.32s | Loss: 3.7311
+--> Metrics: RA: 91.85% | FA: 91.61% | TA: 84.68% | MIA: 0.6244
+----------------------------------------
+[*] evaluating epoch 126...
+--> Epoch [126/200] | Time: 1.31s | Loss: 3.6657
+--> Metrics: RA: 91.64% | FA: 91.49% | TA: 84.48% | MIA: 0.5981
+----------------------------------------
+[*] evaluating epoch 127...
+--> Epoch [127/200] | Time: 1.32s | Loss: 3.6649
+--> Metrics: RA: 90.89% | FA: 91.36% | TA: 83.58% | MIA: 0.6131
+----------------------------------------
+[*] evaluating epoch 128...
+--> Epoch [128/200] | Time: 1.33s | Loss: 3.6486
+--> Metrics: RA: 91.09% | FA: 91.61% | TA: 83.78% | MIA: 0.6144
+----------------------------------------
+[*] evaluating epoch 129...
+--> Epoch [129/200] | Time: 1.33s | Loss: 3.5740
+--> Metrics: RA: 91.12% | FA: 91.61% | TA: 84.08% | MIA: 0.6150
+----------------------------------------
+[*] evaluating epoch 130...
+--> Epoch [130/200] | Time: 1.32s | Loss: 3.5365
+--> Metrics: RA: 91.05% | FA: 91.24% | TA: 83.78% | MIA: 0.6162
+----------------------------------------
+[*] evaluating epoch 131...
+--> Epoch [131/200] | Time: 1.33s | Loss: 3.4993
+--> Metrics: RA: 90.82% | FA: 91.11% | TA: 83.38% | MIA: 0.6163
+----------------------------------------
+[*] evaluating epoch 132...
+--> Epoch [132/200] | Time: 1.33s | Loss: 3.4122
+--> Metrics: RA: 90.70% | FA: 91.11% | TA: 83.78% | MIA: 0.6112
+----------------------------------------
+[*] evaluating epoch 133...
+--> Epoch [133/200] | Time: 1.33s | Loss: 3.4705
+--> Metrics: RA: 90.32% | FA: 90.74% | TA: 82.78% | MIA: 0.6188
+----------------------------------------
+[*] evaluating epoch 134...
+--> Epoch [134/200] | Time: 1.32s | Loss: 3.3945
+--> Metrics: RA: 90.39% | FA: 90.74% | TA: 83.08% | MIA: 0.6156
+----------------------------------------
+[*] evaluating epoch 135...
+--> Epoch [135/200] | Time: 1.32s | Loss: 3.3600
+--> Metrics: RA: 90.10% | FA: 90.24% | TA: 83.18% | MIA: 0.6163
+----------------------------------------
+[*] evaluating epoch 136...
+--> Epoch [136/200] | Time: 1.32s | Loss: 3.3520
+--> Metrics: RA: 89.28% | FA: 89.36% | TA: 80.98% | MIA: 0.6081
+----------------------------------------
+[*] evaluating epoch 137...
+--> Epoch [137/200] | Time: 1.32s | Loss: 3.3405
+--> Metrics: RA: 89.55% | FA: 89.61% | TA: 81.98% | MIA: 0.6125
+----------------------------------------
+[*] evaluating epoch 138...
+--> Epoch [138/200] | Time: 1.31s | Loss: 3.2993
+--> Metrics: RA: 90.03% | FA: 90.11% | TA: 82.28% | MIA: 0.6219
+----------------------------------------
+[*] evaluating epoch 139...
+--> Epoch [139/200] | Time: 1.34s | Loss: 3.2484
+--> Metrics: RA: 89.57% | FA: 89.61% | TA: 81.98% | MIA: 0.6162
+----------------------------------------
+[*] evaluating epoch 140...
+--> Epoch [140/200] | Time: 1.30s | Loss: 3.2128
+--> Metrics: RA: 88.57% | FA: 88.49% | TA: 80.28% | MIA: 0.6050
+----------------------------------------
+[*] evaluating epoch 141...
+--> Epoch [141/200] | Time: 1.30s | Loss: 3.2033
+--> Metrics: RA: 88.95% | FA: 89.11% | TA: 80.98% | MIA: 0.6144
+----------------------------------------
+[*] evaluating epoch 142...
+--> Epoch [142/200] | Time: 1.34s | Loss: 3.1359
+--> Metrics: RA: 88.74% | FA: 87.73% | TA: 80.68% | MIA: 0.6181
+----------------------------------------
+[*] evaluating epoch 143...
+--> Epoch [143/200] | Time: 1.32s | Loss: 3.0307
+--> Metrics: RA: 88.32% | FA: 87.73% | TA: 80.38% | MIA: 0.6000
+----------------------------------------
+[*] evaluating epoch 144...
+--> Epoch [144/200] | Time: 1.37s | Loss: 3.0456
+--> Metrics: RA: 87.67% | FA: 86.98% | TA: 79.48% | MIA: 0.6156
+----------------------------------------
+[*] evaluating epoch 145...
+--> Epoch [145/200] | Time: 1.34s | Loss: 3.0060
+--> Metrics: RA: 88.91% | FA: 88.49% | TA: 81.18% | MIA: 0.6112
+----------------------------------------
+[*] evaluating epoch 146...
+--> Epoch [146/200] | Time: 1.34s | Loss: 2.9768
+--> Metrics: RA: 88.32% | FA: 88.11% | TA: 80.68% | MIA: 0.5869
+----------------------------------------
+[*] evaluating epoch 147...
+--> Epoch [147/200] | Time: 1.32s | Loss: 2.9924
+--> Metrics: RA: 87.97% | FA: 86.73% | TA: 79.68% | MIA: 0.6069
+----------------------------------------
+[*] evaluating epoch 148...
+--> Epoch [148/200] | Time: 1.33s | Loss: 2.9584
+--> Metrics: RA: 87.75% | FA: 87.36% | TA: 79.68% | MIA: 0.6175
+----------------------------------------
+[*] evaluating epoch 149...
+--> Epoch [149/200] | Time: 1.32s | Loss: 2.8823
+--> Metrics: RA: 86.76% | FA: 85.61% | TA: 78.78% | MIA: 0.6075
+----------------------------------------
+[*] evaluating epoch 150...
+--> Epoch [150/200] | Time: 1.31s | Loss: 2.8570
+--> Metrics: RA: 86.54% | FA: 84.61% | TA: 77.98% | MIA: 0.6200
+----------------------------------------
+[*] evaluating epoch 151...
+--> Epoch [151/200] | Time: 1.30s | Loss: 2.8303
+--> Metrics: RA: 87.43% | FA: 85.86% | TA: 79.38% | MIA: 0.6006
+----------------------------------------
+[*] evaluating epoch 152...
+--> Epoch [152/200] | Time: 1.33s | Loss: 2.8549
+--> Metrics: RA: 86.56% | FA: 85.36% | TA: 78.38% | MIA: 0.6169
+----------------------------------------
+[*] evaluating epoch 153...
+--> Epoch [153/200] | Time: 1.32s | Loss: 2.7855
+--> Metrics: RA: 86.10% | FA: 84.86% | TA: 77.98% | MIA: 0.6156
+----------------------------------------
+[*] evaluating epoch 154...
+--> Epoch [154/200] | Time: 1.32s | Loss: 2.7374
+--> Metrics: RA: 86.88% | FA: 85.73% | TA: 78.88% | MIA: 0.6100
+----------------------------------------
+[*] evaluating epoch 155...
+--> Epoch [155/200] | Time: 1.33s | Loss: 2.7897
+--> Metrics: RA: 85.62% | FA: 83.60% | TA: 77.78% | MIA: 0.6100
+----------------------------------------
+[*] evaluating epoch 156...
+--> Epoch [156/200] | Time: 1.32s | Loss: 2.6964
+--> Metrics: RA: 85.44% | FA: 83.98% | TA: 77.48% | MIA: 0.6056
+----------------------------------------
+[*] evaluating epoch 157...
+--> Epoch [157/200] | Time: 1.32s | Loss: 2.7198
+--> Metrics: RA: 85.12% | FA: 83.35% | TA: 77.08% | MIA: 0.6125
+----------------------------------------
+[*] evaluating epoch 158...
+--> Epoch [158/200] | Time: 1.33s | Loss: 2.6443
+--> Metrics: RA: 85.65% | FA: 83.48% | TA: 77.18% | MIA: 0.6187
+----------------------------------------
+[*] evaluating epoch 159...
+--> Epoch [159/200] | Time: 1.31s | Loss: 2.6558
+--> Metrics: RA: 84.60% | FA: 83.23% | TA: 76.88% | MIA: 0.6125
+----------------------------------------
+[*] evaluating epoch 160...
+--> Epoch [160/200] | Time: 1.31s | Loss: 2.5949
+--> Metrics: RA: 85.28% | FA: 83.23% | TA: 77.28% | MIA: 0.6125
+----------------------------------------
+[*] evaluating epoch 161...
+--> Epoch [161/200] | Time: 1.34s | Loss: 2.6100
+--> Metrics: RA: 85.24% | FA: 83.10% | TA: 76.98% | MIA: 0.6144
+----------------------------------------
+[*] evaluating epoch 162...
+--> Epoch [162/200] | Time: 1.32s | Loss: 2.5880
+--> Metrics: RA: 84.58% | FA: 82.98% | TA: 76.58% | MIA: 0.6100
+----------------------------------------
+[*] evaluating epoch 163...
+--> Epoch [163/200] | Time: 1.34s | Loss: 2.5645
+--> Metrics: RA: 85.58% | FA: 83.35% | TA: 76.98% | MIA: 0.6188
+----------------------------------------
+[*] evaluating epoch 164...
+--> Epoch [164/200] | Time: 1.32s | Loss: 2.5621
+--> Metrics: RA: 83.97% | FA: 81.73% | TA: 75.88% | MIA: 0.6188
+----------------------------------------
+[*] evaluating epoch 165...
+--> Epoch [165/200] | Time: 1.33s | Loss: 2.4925
+--> Metrics: RA: 84.26% | FA: 82.48% | TA: 75.88% | MIA: 0.6106
+----------------------------------------
+[*] evaluating epoch 166...
+--> Epoch [166/200] | Time: 1.33s | Loss: 2.4916
+--> Metrics: RA: 84.85% | FA: 83.23% | TA: 76.88% | MIA: 0.6219
+----------------------------------------
+[*] evaluating epoch 167...
+--> Epoch [167/200] | Time: 1.31s | Loss: 2.5120
+--> Metrics: RA: 84.08% | FA: 81.98% | TA: 76.38% | MIA: 0.6138
+----------------------------------------
+[*] evaluating epoch 168...
+--> Epoch [168/200] | Time: 1.30s | Loss: 2.4529
+--> Metrics: RA: 84.18% | FA: 82.10% | TA: 75.48% | MIA: 0.6056
+----------------------------------------
+[*] evaluating epoch 169...
+--> Epoch [169/200] | Time: 1.32s | Loss: 2.3861
+--> Metrics: RA: 84.17% | FA: 82.10% | TA: 75.78% | MIA: 0.6163
+----------------------------------------
+[*] evaluating epoch 170...
+--> Epoch [170/200] | Time: 1.33s | Loss: 2.4320
+--> Metrics: RA: 83.16% | FA: 80.98% | TA: 75.08% | MIA: 0.6081
+----------------------------------------
+[*] evaluating epoch 171...
+--> Epoch [171/200] | Time: 1.34s | Loss: 2.3983
+--> Metrics: RA: 83.41% | FA: 80.98% | TA: 75.68% | MIA: 0.6119
+----------------------------------------
+[*] evaluating epoch 172...
+--> Epoch [172/200] | Time: 1.33s | Loss: 2.3630
+--> Metrics: RA: 83.33% | FA: 81.98% | TA: 74.87% | MIA: 0.6044
+----------------------------------------
+[*] evaluating epoch 173...
+--> Epoch [173/200] | Time: 1.34s | Loss: 2.3052
+--> Metrics: RA: 83.46% | FA: 81.85% | TA: 75.18% | MIA: 0.6150
+----------------------------------------
+[*] evaluating epoch 174...
+--> Epoch [174/200] | Time: 1.33s | Loss: 2.3418
+--> Metrics: RA: 83.11% | FA: 80.60% | TA: 74.67% | MIA: 0.6125
+----------------------------------------
+[*] evaluating epoch 175...
+--> Epoch [175/200] | Time: 1.33s | Loss: 2.2800
+--> Metrics: RA: 82.65% | FA: 80.48% | TA: 74.87% | MIA: 0.6281
+----------------------------------------
+[*] evaluating epoch 176...
+--> Epoch [176/200] | Time: 1.33s | Loss: 2.2624
+--> Metrics: RA: 83.40% | FA: 81.48% | TA: 75.08% | MIA: 0.6106
+----------------------------------------
+[*] evaluating epoch 177...
+--> Epoch [177/200] | Time: 1.33s | Loss: 2.2134
+--> Metrics: RA: 82.77% | FA: 80.23% | TA: 75.08% | MIA: 0.5994
+----------------------------------------
+[*] evaluating epoch 178...
+--> Epoch [178/200] | Time: 1.30s | Loss: 2.1867
+--> Metrics: RA: 82.72% | FA: 80.60% | TA: 74.27% | MIA: 0.6069
+----------------------------------------
+[*] evaluating epoch 179...
+--> Epoch [179/200] | Time: 1.33s | Loss: 2.1809
+--> Metrics: RA: 82.04% | FA: 79.97% | TA: 74.07% | MIA: 0.6050
+----------------------------------------
+[*] early stopping triggered at epoch 179 (FA <= 0.8)
+
+[*] unlearning complete. Total time: 239.20s
+[*] final model saved to checkpoint/unlearn/boundary_expanding_pacs_resnet18/unlearned_boundary_expanding_boundary_expanding_pacs_resnet18.pt

@@ -1,0 +1,161 @@
+/home/pnu_r/miniconda3/envs/wav2vec_finetune/lib/python3.11/site-packages/_distutils_hack/__init__.py:53: UserWarning: Reliance on distutils from stdlib is deprecated. Users must rely on setuptools to provide the distutils module. Avoid importing distutils or import setuptools first, and avoid setting SETUPTOOLS_USE_DISTUTILS=stdlib. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+/home/pnu_r/miniconda3/envs/wav2vec_finetune/lib/python3.11/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.3.0) or chardet (7.4.3)/charset_normalizer (3.3.2) doesn't match a supported version!
+  warnings.warn(
+/home/pnu_r/miniconda3/envs/wav2vec_finetune/lib/python3.11/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/home/pnu_r/miniconda3/envs/wav2vec_finetune/lib/python3.11/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/home/pnu_r/AMC/MoE/benchmark/architecture/deity.py:360: UserWarning: Overwriting deit_tiny_patch16_224 in registry with architecture.deity.deit_tiny_patch16_224. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  @register_model
+/home/pnu_r/AMC/MoE/benchmark/architecture/deity.py:365: UserWarning: Overwriting deit_small_patch16_224 in registry with architecture.deity.deit_small_patch16_224. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  @register_model
+/home/pnu_r/AMC/MoE/benchmark/architecture/deity.py:370: UserWarning: Overwriting deit_base_patch16_224 in registry with architecture.deity.deit_base_patch16_224. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  @register_model
+/home/pnu_r/AMC/MoE/benchmark/architecture/deity.py:375: UserWarning: Overwriting deit_base_patch16_384 in registry with architecture.deity.deit_base_patch16_384. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  @register_model
+/home/pnu_r/AMC/MoE/benchmark/architecture/deity.py:380: UserWarning: Overwriting deit_tiny_distilled_patch16_224 in registry with architecture.deity.deit_tiny_distilled_patch16_224. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  @register_model
+/home/pnu_r/AMC/MoE/benchmark/architecture/deity.py:385: UserWarning: Overwriting deit_small_distilled_patch16_224 in registry with architecture.deity.deit_small_distilled_patch16_224. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  @register_model
+/home/pnu_r/AMC/MoE/benchmark/architecture/deity.py:390: UserWarning: Overwriting deit_base_distilled_patch16_224 in registry with architecture.deity.deit_base_distilled_patch16_224. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  @register_model
+/home/pnu_r/AMC/MoE/benchmark/architecture/deity.py:395: UserWarning: Overwriting deit_base_distilled_patch16_384 in registry with architecture.deity.deit_base_distilled_patch16_384. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  @register_model
+wandb: Using wandb-core as the SDK backend.  Please refer to https://wandb.me/wandb-core for more information.
+wandb: Currently logged in as: daothanh (vinuni-continual-learning) to https://api.wandb.ai. Use `wandb login --relogin` to force relogin
+wandb: Tracking run with wandb version 0.19.8
+wandb: Run data is saved locally in /home/pnu_r/AMC/MoE/benchmark/wandb/run-20260604_001703-5zsuyr1y
+wandb: Run `wandb offline` to turn off syncing.
+wandb: Syncing run learn_cifar100_random_deit_s_16
+wandb: ⭐️ View project at https://wandb.ai/daothanh/unlearning
+wandb: 🚀 View run at https://wandb.ai/daothanh/unlearning/runs/5zsuyr1y
+
+[*] Starting Base Training Phase
+epoch [1/100] | loss: 3.9876 | ra: 45.63% | fa: 45.31% | ta: 44.76% | mia: 0.6684 | time: 57.45s
+epoch [2/100] | loss: 2.4322 | ra: 67.03% | fa: 67.07% | ta: 65.56% | mia: 0.6287 | time: 56.16s
+epoch [3/100] | loss: 1.6772 | ra: 74.97% | fa: 75.08% | ta: 72.76% | mia: 0.5819 | time: 56.31s
+epoch [4/100] | loss: 1.2908 | ra: 79.54% | fa: 79.68% | ta: 77.06% | mia: 0.5667 | time: 56.16s
+epoch [5/100] | loss: 1.0574 | ra: 82.41% | fa: 82.49% | ta: 78.92% | mia: 0.5545 | time: 56.56s
+epoch [6/100] | loss: 0.9039 | ra: 84.00% | fa: 84.34% | ta: 81.04% | mia: 0.5518 | time: 56.35s
+epoch [7/100] | loss: 0.7934 | ra: 85.55% | fa: 85.92% | ta: 81.84% | mia: 0.5498 | time: 56.00s
+epoch [8/100] | loss: 0.7140 | ra: 86.75% | fa: 87.20% | ta: 82.78% | mia: 0.5465 | time: 56.14s
+epoch [9/100] | loss: 0.6506 | ra: 88.02% | fa: 88.30% | ta: 83.32% | mia: 0.5461 | time: 55.96s
+epoch [10/100] | loss: 0.5995 | ra: 89.11% | fa: 89.35% | ta: 83.90% | mia: 0.5398 | time: 56.03s
+epoch [11/100] | loss: 0.5551 | ra: 89.53% | fa: 90.06% | ta: 84.48% | mia: 0.5379 | time: 56.15s
+epoch [12/100] | loss: 0.5161 | ra: 90.38% | fa: 90.72% | ta: 84.98% | mia: 0.5348 | time: 55.81s
+epoch [13/100] | loss: 0.4805 | ra: 91.34% | fa: 91.31% | ta: 84.94% | mia: 0.5389 | time: 55.88s
+epoch [14/100] | loss: 0.4496 | ra: 91.86% | fa: 91.99% | ta: 85.64% | mia: 0.5343 | time: 55.88s
+epoch [15/100] | loss: 0.4270 | ra: 92.40% | fa: 92.55% | ta: 86.06% | mia: 0.5369 | time: 55.76s
+epoch [16/100] | loss: 0.4043 | ra: 92.88% | fa: 93.13% | ta: 86.10% | mia: 0.5367 | time: 55.74s
+epoch [17/100] | loss: 0.3805 | ra: 93.31% | fa: 93.36% | ta: 86.62% | mia: 0.5382 | time: 55.65s
+epoch [18/100] | loss: 0.3573 | ra: 93.73% | fa: 93.74% | ta: 86.46% | mia: 0.5352 | time: 55.81s
+epoch [19/100] | loss: 0.3439 | ra: 94.13% | fa: 94.23% | ta: 86.18% | mia: 0.5352 | time: 56.09s
+epoch [20/100] | loss: 0.3260 | ra: 94.49% | fa: 94.58% | ta: 86.52% | mia: 0.5392 | time: 55.84s
+epoch [21/100] | loss: 0.3092 | ra: 95.01% | fa: 94.92% | ta: 87.10% | mia: 0.5400 | time: 55.72s
+epoch [22/100] | loss: 0.2941 | ra: 95.25% | fa: 95.24% | ta: 87.38% | mia: 0.5344 | time: 55.57s
+epoch [23/100] | loss: 0.2805 | ra: 95.83% | fa: 95.66% | ta: 87.46% | mia: 0.5335 | time: 55.67s
+epoch [24/100] | loss: 0.2655 | ra: 96.00% | fa: 95.92% | ta: 87.74% | mia: 0.5383 | time: 55.73s
+epoch [25/100] | loss: 0.2559 | ra: 96.30% | fa: 96.24% | ta: 87.28% | mia: 0.5322 | time: 55.60s
+epoch [26/100] | loss: 0.2407 | ra: 96.62% | fa: 96.42% | ta: 87.44% | mia: 0.5347 | time: 55.66s
+epoch [27/100] | loss: 0.2324 | ra: 96.68% | fa: 96.53% | ta: 87.60% | mia: 0.5348 | time: 55.55s
+epoch [28/100] | loss: 0.2208 | ra: 96.95% | fa: 96.88% | ta: 88.00% | mia: 0.5328 | time: 55.71s
+epoch [29/100] | loss: 0.2136 | ra: 97.32% | fa: 97.16% | ta: 87.58% | mia: 0.5317 | time: 55.68s
+epoch [30/100] | loss: 0.2078 | ra: 97.36% | fa: 97.38% | ta: 87.74% | mia: 0.5372 | time: 55.80s
+epoch [31/100] | loss: 0.1940 | ra: 97.69% | fa: 97.51% | ta: 87.86% | mia: 0.5280 | time: 55.62s
+epoch [32/100] | loss: 0.1866 | ra: 97.90% | fa: 97.66% | ta: 87.94% | mia: 0.5333 | time: 55.60s
+epoch [33/100] | loss: 0.1800 | ra: 97.93% | fa: 97.82% | ta: 88.06% | mia: 0.5332 | time: 55.57s
+epoch [34/100] | loss: 0.1682 | ra: 98.08% | fa: 98.01% | ta: 88.06% | mia: 0.5301 | time: 55.69s
+epoch [35/100] | loss: 0.1641 | ra: 98.32% | fa: 98.38% | ta: 87.96% | mia: 0.5374 | time: 55.74s
+epoch [36/100] | loss: 0.1599 | ra: 98.42% | fa: 98.41% | ta: 88.20% | mia: 0.5363 | time: 55.64s
+epoch [37/100] | loss: 0.1556 | ra: 98.63% | fa: 98.47% | ta: 87.98% | mia: 0.5338 | time: 55.54s
+epoch [38/100] | loss: 0.1490 | ra: 98.64% | fa: 98.55% | ta: 88.24% | mia: 0.5310 | time: 55.69s
+epoch [39/100] | loss: 0.1452 | ra: 98.72% | fa: 98.64% | ta: 88.26% | mia: 0.5285 | time: 55.69s
+epoch [40/100] | loss: 0.1359 | ra: 98.93% | fa: 98.86% | ta: 88.44% | mia: 0.5280 | time: 55.64s
+epoch [41/100] | loss: 0.1332 | ra: 98.95% | fa: 98.92% | ta: 88.34% | mia: 0.5358 | time: 55.71s
+epoch [42/100] | loss: 0.1273 | ra: 98.92% | fa: 98.86% | ta: 88.04% | mia: 0.5315 | time: 55.30s
+epoch [43/100] | loss: 0.1248 | ra: 99.17% | fa: 99.16% | ta: 88.58% | mia: 0.5336 | time: 55.47s
+epoch [44/100] | loss: 0.1199 | ra: 99.17% | fa: 99.16% | ta: 88.18% | mia: 0.5365 | time: 55.22s
+epoch [45/100] | loss: 0.1149 | ra: 99.15% | fa: 99.09% | ta: 88.50% | mia: 0.5376 | time: 55.37s
+epoch [46/100] | loss: 0.1121 | ra: 99.21% | fa: 99.26% | ta: 88.30% | mia: 0.5312 | time: 55.31s
+epoch [47/100] | loss: 0.1080 | ra: 99.32% | fa: 99.35% | ta: 88.42% | mia: 0.5307 | time: 55.18s
+epoch [48/100] | loss: 0.1036 | ra: 99.41% | fa: 99.44% | ta: 88.52% | mia: 0.5279 | time: 55.26s
+epoch [49/100] | loss: 0.1005 | ra: 99.47% | fa: 99.52% | ta: 88.52% | mia: 0.5320 | time: 55.13s
+epoch [50/100] | loss: 0.0986 | ra: 99.39% | fa: 99.41% | ta: 88.34% | mia: 0.5316 | time: 55.08s
+epoch [51/100] | loss: 0.0976 | ra: 99.55% | fa: 99.50% | ta: 88.38% | mia: 0.5347 | time: 55.14s
+epoch [52/100] | loss: 0.0874 | ra: 99.57% | fa: 99.62% | ta: 88.22% | mia: 0.5317 | time: 55.12s
+epoch [53/100] | loss: 0.0902 | ra: 99.51% | fa: 99.59% | ta: 88.20% | mia: 0.5348 | time: 55.25s
+epoch [54/100] | loss: 0.0879 | ra: 99.58% | fa: 99.62% | ta: 88.34% | mia: 0.5353 | time: 55.21s
+epoch [55/100] | loss: 0.0854 | ra: 99.56% | fa: 99.59% | ta: 88.34% | mia: 0.5340 | time: 55.30s
+epoch [56/100] | loss: 0.0808 | ra: 99.63% | fa: 99.64% | ta: 88.20% | mia: 0.5348 | time: 55.02s
+epoch [57/100] | loss: 0.0793 | ra: 99.69% | fa: 99.70% | ta: 88.56% | mia: 0.5272 | time: 55.22s
+epoch [58/100] | loss: 0.0754 | ra: 99.72% | fa: 99.74% | ta: 88.32% | mia: 0.5289 | time: 55.10s
+epoch [59/100] | loss: 0.0760 | ra: 99.74% | fa: 99.76% | ta: 88.10% | mia: 0.5327 | time: 55.16s
+epoch [60/100] | loss: 0.0724 | ra: 99.71% | fa: 99.79% | ta: 88.28% | mia: 0.5288 | time: 55.15s
+epoch [61/100] | loss: 0.0663 | ra: 99.70% | fa: 99.73% | ta: 88.42% | mia: 0.5272 | time: 55.03s
+epoch [62/100] | loss: 0.0703 | ra: 99.80% | fa: 99.75% | ta: 88.32% | mia: 0.5252 | time: 54.96s
+epoch [63/100] | loss: 0.0645 | ra: 99.78% | fa: 99.76% | ta: 87.96% | mia: 0.5307 | time: 55.22s
+epoch [64/100] | loss: 0.0673 | ra: 99.81% | fa: 99.82% | ta: 88.36% | mia: 0.5315 | time: 55.23s
+epoch [65/100] | loss: 0.0648 | ra: 99.77% | fa: 99.79% | ta: 88.18% | mia: 0.5273 | time: 55.16s
+epoch [66/100] | loss: 0.0620 | ra: 99.81% | fa: 99.83% | ta: 87.98% | mia: 0.5231 | time: 55.02s
+epoch [67/100] | loss: 0.0623 | ra: 99.80% | fa: 99.81% | ta: 88.08% | mia: 0.5267 | time: 54.99s
+epoch [68/100] | loss: 0.0587 | ra: 99.83% | fa: 99.84% | ta: 88.12% | mia: 0.5278 | time: 55.25s
+epoch [69/100] | loss: 0.0584 | ra: 99.85% | fa: 99.87% | ta: 88.54% | mia: 0.5277 | time: 54.97s
+epoch [70/100] | loss: 0.0587 | ra: 99.85% | fa: 99.84% | ta: 88.26% | mia: 0.5248 | time: 55.11s
+epoch [71/100] | loss: 0.0572 | ra: 99.84% | fa: 99.85% | ta: 88.46% | mia: 0.5256 | time: 54.88s
+epoch [72/100] | loss: 0.0543 | ra: 99.90% | fa: 99.87% | ta: 88.12% | mia: 0.5243 | time: 55.25s
+epoch [73/100] | loss: 0.0542 | ra: 99.86% | fa: 99.86% | ta: 88.32% | mia: 0.5205 | time: 55.25s
+epoch [74/100] | loss: 0.0535 | ra: 99.88% | fa: 99.91% | ta: 88.64% | mia: 0.5230 | time: 55.04s
+epoch [75/100] | loss: 0.0504 | ra: 99.87% | fa: 99.91% | ta: 88.58% | mia: 0.5231 | time: 55.08s
+epoch [76/100] | loss: 0.0496 | ra: 99.84% | fa: 99.88% | ta: 88.44% | mia: 0.5293 | time: 55.06s
+epoch [77/100] | loss: 0.0487 | ra: 99.87% | fa: 99.88% | ta: 88.34% | mia: 0.5222 | time: 55.36s
+epoch [78/100] | loss: 0.0503 | ra: 99.91% | fa: 99.92% | ta: 88.52% | mia: 0.5151 | time: 55.08s
+epoch [79/100] | loss: 0.0498 | ra: 99.88% | fa: 99.94% | ta: 88.74% | mia: 0.5248 | time: 54.97s
+epoch [80/100] | loss: 0.0444 | ra: 99.93% | fa: 99.88% | ta: 88.60% | mia: 0.5236 | time: 54.97s
+epoch [81/100] | loss: 0.0449 | ra: 99.92% | fa: 99.92% | ta: 88.56% | mia: 0.5223 | time: 55.00s
+epoch [82/100] | loss: 0.0460 | ra: 99.91% | fa: 99.90% | ta: 88.62% | mia: 0.5239 | time: 55.09s
+epoch [83/100] | loss: 0.0451 | ra: 99.93% | fa: 99.91% | ta: 88.42% | mia: 0.5307 | time: 55.34s
+epoch [84/100] | loss: 0.0443 | ra: 99.90% | fa: 99.93% | ta: 88.54% | mia: 0.5299 | time: 55.04s
+epoch [85/100] | loss: 0.0398 | ra: 99.93% | fa: 99.96% | ta: 88.58% | mia: 0.5256 | time: 55.10s
+epoch [86/100] | loss: 0.0442 | ra: 99.95% | fa: 99.94% | ta: 88.56% | mia: 0.5266 | time: 55.22s
+epoch [87/100] | loss: 0.0424 | ra: 99.88% | fa: 99.89% | ta: 88.50% | mia: 0.5250 | time: 54.85s
+epoch [88/100] | loss: 0.0410 | ra: 99.94% | fa: 99.95% | ta: 88.62% | mia: 0.5312 | time: 55.15s
+epoch [89/100] | loss: 0.0399 | ra: 99.91% | fa: 99.95% | ta: 88.56% | mia: 0.5272 | time: 55.46s
+epoch [90/100] | loss: 0.0408 | ra: 99.87% | fa: 99.92% | ta: 88.68% | mia: 0.5247 | time: 55.60s
+epoch [91/100] | loss: 0.0398 | ra: 99.92% | fa: 99.94% | ta: 88.90% | mia: 0.5234 | time: 55.65s
+epoch [92/100] | loss: 0.0389 | ra: 99.94% | fa: 99.94% | ta: 88.38% | mia: 0.5193 | time: 55.66s
+epoch [93/100] | loss: 0.0378 | ra: 99.95% | fa: 99.93% | ta: 88.74% | mia: 0.5272 | time: 55.54s
+epoch [94/100] | loss: 0.0378 | ra: 99.93% | fa: 99.92% | ta: 88.44% | mia: 0.5241 | time: 55.57s
+epoch [95/100] | loss: 0.0361 | ra: 99.95% | fa: 99.90% | ta: 88.42% | mia: 0.5227 | time: 55.54s
+epoch [96/100] | loss: 0.0366 | ra: 99.95% | fa: 99.96% | ta: 88.84% | mia: 0.5235 | time: 55.44s
+epoch [97/100] | loss: 0.0329 | ra: 99.96% | fa: 99.96% | ta: 88.38% | mia: 0.5195 | time: 55.33s
+epoch [98/100] | loss: 0.0344 | ra: 99.95% | fa: 99.97% | ta: 88.80% | mia: 0.5235 | time: 55.52s
+epoch [99/100] | loss: 0.0343 | ra: 99.98% | fa: 99.96% | ta: 88.68% | mia: 0.5237 | time: 55.58s
+wandb: uploading config.yaml
+wandb:                                                                                
+wandb: 
+wandb: Run history:
+wandb:                epoch ▁▁▂▂▂▂▂▂▂▂▃▃▃▃▃▄▄▄▄▄▅▅▅▅▅▅▆▆▆▆▆▆▆▇▇▇▇▇██
+wandb:      forget_accuracy ▁▄▆▆▇▇▇█████████████████████████████████
+wandb:            mia_score █▅▃▃▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▂▁▂▁▂▁▁▁▂▁▁▁▂▁▁▁▁▁
+wandb:       peak_memory_gb ▁
+wandb:      retain_accuracy ▁▃▄▅▆▆▇▇▇▇▇█████████████████████████████
+wandb:        test_accuracy ▁▄▅▆▇▇▇▇▇███████████████████████████████
+wandb: total_train_time_sec ▁
+wandb:           train_loss █▅▃▂▂▂▂▂▂▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁▁
+wandb: 
+wandb: Run summary:
+wandb:                epoch 100
+wandb:      forget_accuracy 0.99919
+wandb:            mia_score 0.5183
+wandb:       peak_memory_gb 4.605
+wandb:      retain_accuracy 0.99942
+wandb:        test_accuracy 0.883
+wandb: total_train_time_sec 5548.61828
+wandb:           train_loss 0.03393
+wandb: 
+wandb: 🚀 View run learn_cifar100_random_deit_s_16 at: https://wandb.ai/daothanh/unlearning/runs/5zsuyr1y
+wandb: ⭐️ View project at: https://wandb.ai/daothanh/unlearning
+wandb: Synced 5 W&B file(s), 0 media file(s), 0 artifact file(s) and 0 other file(s)
+wandb: Find logs at: ./wandb/run-20260604_001703-5zsuyr1y/logs
+epoch [100/100] | loss: 0.0339 | ra: 99.94% | fa: 99.92% | ta: 88.30% | mia: 0.5183 | time: 55.51s

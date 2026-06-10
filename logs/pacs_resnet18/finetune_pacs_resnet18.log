@@ -1,0 +1,127 @@
+/home/pnu_r/miniconda3/envs/wav2vec_finetune/lib/python3.11/site-packages/_distutils_hack/__init__.py:53: UserWarning: Reliance on distutils from stdlib is deprecated. Users must rely on setuptools to provide the distutils module. Avoid importing distutils or import setuptools first, and avoid setting SETUPTOOLS_USE_DISTUTILS=stdlib. Register concerns at https://github.com/pypa/setuptools/issues/new?template=distutils-deprecation.yml
+  warnings.warn(
+/home/pnu_r/miniconda3/envs/wav2vec_finetune/lib/python3.11/site-packages/requests/__init__.py:113: RequestsDependencyWarning: urllib3 (2.3.0) or chardet (7.4.3)/charset_normalizer (3.3.2) doesn't match a supported version!
+  warnings.warn(
+wandb is installed but `wandb.integration.weave` is missing. Automatic wandb<>weave run linking is disabled. To enable it, upgrade wandb:
+    pip install --upgrade 'weave[wandb]'
+/home/pnu_r/miniconda3/envs/wav2vec_finetune/lib/python3.11/site-packages/timm/models/layers/__init__.py:48: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+/home/pnu_r/miniconda3/envs/wav2vec_finetune/lib/python3.11/site-packages/timm/models/registry.py:4: FutureWarning: Importing from timm.models.registry is deprecated, please import via timm.models
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.models", FutureWarning)
+/home/pnu_r/AMC/MoE/benchmark/architecture/deity.py:360: UserWarning: Overwriting deit_tiny_patch16_224 in registry with architecture.deity.deit_tiny_patch16_224. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  @register_model
+/home/pnu_r/AMC/MoE/benchmark/architecture/deity.py:365: UserWarning: Overwriting deit_small_patch16_224 in registry with architecture.deity.deit_small_patch16_224. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  @register_model
+/home/pnu_r/AMC/MoE/benchmark/architecture/deity.py:370: UserWarning: Overwriting deit_base_patch16_224 in registry with architecture.deity.deit_base_patch16_224. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  @register_model
+/home/pnu_r/AMC/MoE/benchmark/architecture/deity.py:375: UserWarning: Overwriting deit_base_patch16_384 in registry with architecture.deity.deit_base_patch16_384. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  @register_model
+/home/pnu_r/AMC/MoE/benchmark/architecture/deity.py:380: UserWarning: Overwriting deit_tiny_distilled_patch16_224 in registry with architecture.deity.deit_tiny_distilled_patch16_224. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  @register_model
+/home/pnu_r/AMC/MoE/benchmark/architecture/deity.py:385: UserWarning: Overwriting deit_small_distilled_patch16_224 in registry with architecture.deity.deit_small_distilled_patch16_224. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  @register_model
+/home/pnu_r/AMC/MoE/benchmark/architecture/deity.py:390: UserWarning: Overwriting deit_base_distilled_patch16_224 in registry with architecture.deity.deit_base_distilled_patch16_224. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  @register_model
+/home/pnu_r/AMC/MoE/benchmark/architecture/deity.py:395: UserWarning: Overwriting deit_base_distilled_patch16_384 in registry with architecture.deity.deit_base_distilled_patch16_384. This is because the name being registered conflicts with an existing name. Please check if this is not expected.
+  @register_model
+[36m[1mweave[0m: Logged in as Weights & Biases user: daothanh.
+[36m[1mweave[0m: View Weave data at https://wandb.ai/daothanh/unlearning/weave
+/home/pnu_r/AMC/MoE/benchmark/unlearn.py:252: FutureWarning: You are using `torch.load` with `weights_only=False` (the current default value), which uses the default pickle module implicitly. It is possible to construct malicious pickle data which will execute arbitrary code during unpickling (See https://github.com/pytorch/pytorch/blob/main/SECURITY.md#untrusted-models for more details). In a future release, the default value for `weights_only` will be flipped to `True`. This limits the functions that could be executed during unpickling. Arbitrary objects will no longer be allowed to be loaded via this mode unless they are explicitly allowlisted by the user via `torch.serialization.add_safe_globals`. We recommend you start setting `weights_only=True` for any use case where you don't have full control of the loaded file. Please open an issue on GitHub for any issues related to this experimental feature.
+  model.load_state_dict(torch.load(args.pretrained_model_path, map_location=device))
+
+========================================
+[*] initializing unlearning pipeline
+[*] config: config/random_unlearn/finetune_pacs_resnet18.yaml
+[*] device: cuda
+
+========================================
+[*] loading dataset: pacs
+[*] unlearning setting: random
+[*] split sizes -> retain: 7193 | forget: 799 | test: 999 | unseen: 1000
+
+========================================
+[*] loading model: resnet18
+
+========================================
+[*] starting unlearning phase (finetune)
+[*] evaluating epoch 1...
+--> Epoch [1/200] | Time: 9.81s | Loss: 0.0022
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 95.90% | MIA: 0.5969
+----------------------------------------
+[*] evaluating epoch 2...
+--> Epoch [2/200] | Time: 7.49s | Loss: 0.0022
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 95.70% | MIA: 0.5919
+----------------------------------------
+[*] evaluating epoch 3...
+--> Epoch [3/200] | Time: 7.80s | Loss: 0.0035
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 96.40% | MIA: 0.5875
+----------------------------------------
+[*] evaluating epoch 4...
+--> Epoch [4/200] | Time: 7.82s | Loss: 0.0031
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 96.70% | MIA: 0.6050
+----------------------------------------
+[*] evaluating epoch 5...
+--> Epoch [5/200] | Time: 7.48s | Loss: 0.0014
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 96.10% | MIA: 0.5775
+----------------------------------------
+[*] evaluating epoch 6...
+--> Epoch [6/200] | Time: 7.70s | Loss: 0.0017
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 96.60% | MIA: 0.5875
+----------------------------------------
+[*] evaluating epoch 7...
+--> Epoch [7/200] | Time: 7.55s | Loss: 0.0021
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 95.90% | MIA: 0.5912
+----------------------------------------
+[*] evaluating epoch 8...
+--> Epoch [8/200] | Time: 7.89s | Loss: 0.0014
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 96.90% | MIA: 0.5813
+----------------------------------------
+[*] evaluating epoch 9...
+--> Epoch [9/200] | Time: 7.77s | Loss: 0.0016
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 96.30% | MIA: 0.5887
+----------------------------------------
+[*] evaluating epoch 10...
+--> Epoch [10/200] | Time: 7.76s | Loss: 0.0023
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 96.00% | MIA: 0.5863
+----------------------------------------
+[*] evaluating epoch 11...
+--> Epoch [11/200] | Time: 7.48s | Loss: 0.0021
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 96.30% | MIA: 0.5806
+----------------------------------------
+[*] evaluating epoch 12...
+--> Epoch [12/200] | Time: 7.48s | Loss: 0.0016
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 96.10% | MIA: 0.5981
+----------------------------------------
+[*] evaluating epoch 13...
+--> Epoch [13/200] | Time: 7.80s | Loss: 0.0014
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 96.30% | MIA: 0.5875
+----------------------------------------
+[*] evaluating epoch 14...
+--> Epoch [14/200] | Time: 7.79s | Loss: 0.0035
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 96.50% | MIA: 0.5831
+----------------------------------------
+[*] evaluating epoch 15...
+--> Epoch [15/200] | Time: 7.47s | Loss: 0.0017
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 96.50% | MIA: 0.5719
+----------------------------------------
+[*] evaluating epoch 16...
+--> Epoch [16/200] | Time: 7.93s | Loss: 0.0014
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 96.40% | MIA: 0.5712
+----------------------------------------
+[*] evaluating epoch 17...
+--> Epoch [17/200] | Time: 7.74s | Loss: 0.0009
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 96.40% | MIA: 0.5669
+----------------------------------------
+[*] evaluating epoch 18...
+--> Epoch [18/200] | Time: 7.73s | Loss: 0.0009
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 96.30% | MIA: 0.5850
+----------------------------------------
+[*] evaluating epoch 19...
+--> Epoch [19/200] | Time: 7.51s | Loss: 0.0011
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 96.40% | MIA: 0.5869
+----------------------------------------
+[*] evaluating epoch 20...
+--> Epoch [20/200] | Time: 7.73s | Loss: 0.0013
+--> Metrics: RA: 100.00% | FA: 100.00% | TA: 96.50% | MIA: 0.5894
+----------------------------------------
+[*] evaluating epoch 21...
