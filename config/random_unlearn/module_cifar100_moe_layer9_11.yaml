@@ -11,7 +11,7 @@ unlearn_setting: "random"
 forget_ratio: 0.30
 
 alpha: 1.0
-k_u: 2                          # 1 of 4 experts retargeted per MoE block
+k_u: 2                          # 1 of 12 experts retargeted per MoE block
 beta: 3.0
 gamma: 1.0
 eta: 0.1
