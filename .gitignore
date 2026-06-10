@@ -1,6 +1,7 @@
 checkpoint
 config
 wandb
+logs
 dataset/downloader/dataset
 moe_deit_model.py
 README.md
