@@ -1,0 +1,13 @@
+dataset: "cifar100"
+data_dir: "/home/pnu_r/AMC/MoE/benchmark/dataset/downloader/dataset/data_folder/cifar100"
+
+model_name: "deit_small_patch16_224"
+pretrained: true
+
+unlearn_setting: "random"
+forget_ratio: 0.40
+
+epochs: 100
+batch_size: 64
+lr: 5.0e-5
+seed: 42

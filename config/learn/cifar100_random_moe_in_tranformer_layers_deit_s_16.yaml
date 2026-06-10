@@ -1,0 +1,19 @@
+dataset: "cifar100"
+data_dir: "/home/pnu_r/AMC/MoE/benchmark/dataset/downloader/dataset/data_folder/cifar100"
+
+model_name: "moe_deit_small_patch16_224"
+num_experts: 4
+top_k: 2
+pretrained: true
+
+unlearn_setting: "random"
+forget_ratio: 0.30
+
+epochs: 200
+
+batch_size: 64
+lr: 3.0e-4
+backbone_lr_scale: 0.1
+weight_decay: 0.05
+seed: 42
+

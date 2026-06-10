@@ -1,0 +1,19 @@
+dataset: "cifar10"
+data_dir: "/home/pnu_r/AMC/MoE/MoE_Unlearning/domainbed/data/CIFAR10"
+
+model_name: "resnet18"
+pretrained_model_path: "checkpoint/learn/cifar10_random_resnet18/cifar10_random_resnet18.pt"
+
+unlearn_algo: "rl"
+unlearn_setting: "random"
+forget_ratio: 0.10
+
+
+
+
+
+epochs: 200
+batch_size: 64
+lr: 5.0e-6
+fa_threshold: 0.80
+seed: 42

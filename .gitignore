@@ -1,7 +1,10 @@
 checkpoint
-config
 wandb
 logs
+config/class_unlearn
+config/domain_unlearn
+config/learn_old
+config/random_unlearn_old
 dataset/downloader/dataset
 moe_deit_model.py
 README.md

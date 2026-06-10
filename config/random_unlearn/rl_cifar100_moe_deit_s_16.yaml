@@ -1,0 +1,20 @@
+dataset: "cifar100"
+data_dir: "/home/pnu_r/AMC/MoE/benchmark/dataset/downloader/dataset/data_folder/cifar100"
+
+model_name: "module_small_patch16_224"
+num_experts: 6
+expert_depth: 2
+expert_hidden_ratio: 0.10
+gate_k: 2
+pretrained_model_path: "checkpoint/learn/cifar100_random_module_s_16/cifar100_random_module_s_16.pt"
+
+unlearn_algo: "rl"
+unlearn_setting: "random"
+forget_ratio: 0.40
+
+
+epochs: 200
+batch_size: 64
+lr: 1.0e-6
+fa_threshold: 0.80
+seed: 42

@@ -1,0 +1,13 @@
+dataset: "pacs"
+data_dir: "/home/pnu_r/AMC/MoE/MoE_Unlearning/domainbed/data/PACS"
+
+model_name: "resnet18"
+pretrained: true
+
+unlearn_setting: "domain"
+forget_domains: [0]   # 0 = art_painting
+
+epochs: 100
+batch_size: 32
+lr: 1.0e-4
+seed: 42

@@ -1,0 +1,13 @@
+dataset: "pacs"
+data_dir: "/home/pnu_r/AMC/MoE/MoE_Unlearning/domainbed/data/PACS"
+
+model_name: "deit_small_patch16_224"
+pretrained: true
+
+unlearn_setting: "domain"
+forget_domains: [0]   # 0 = art_painting
+
+epochs: 100
+batch_size: 32
+lr: 5.0e-6
+seed: 42
